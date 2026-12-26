@@ -1,5 +1,7 @@
 # FoodSave — Smart Perishable Inventory Management & Expiry-Based Scheduling System
 
+![FoodSave](FoodSave-banner.png)
+
 A Linux Shell (Bash) project for managing perishable products, stock, expiry dates, discounts, sales, and reports. The separate OS Lab menu has been removed.
 
 ## Run
